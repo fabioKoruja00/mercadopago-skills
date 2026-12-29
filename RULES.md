@@ -18,7 +18,7 @@ Antes de instalar qualquer dependência, componente ou ferramenta, mandar mensag
 
 Toda PR entra na branch padrão em **squash** com mensagem limpa (`gh pr merge N --squash --delete-branch --subject "<título> (#N)" --body "<nota e Closes>"`): um commit só por PR, sem merge commit e sem a lista de commits da branch.
 
-**O corpo da PR acompanha o trabalho**: a cada push, o corpo da PR é atualizado (`gh pr edit N --body-file`) com o que já foi feito e o que está em andamento. O texto da abertura não fica parado até o merge.
+**O corpo da PR acompanha o trabalho**: a cada push e a cada rodada de achados da revisão, o corpo da PR é atualizado (`gh pr edit N --body-file`) com o que já foi feito, o que está em andamento, os achados corrigidos e os recusados, com o motivo. O texto da abertura não fica parado até o merge.
 
 **Mesma branch e mesmo assunto, mesma PR**: com uma PR aberta sobre o assunto, o conserto novo entra nela como commit, com a issue no `Closes` e o corpo atualizado. PR nova só para outro assunto ou outra branch de destino.
 
