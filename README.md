@@ -42,6 +42,17 @@ a documentação oficial. Produtos, parâmetros, prazos e ferramentas podem
 mudar; confira a página vinculada antes de implementar ou publicar pagamentos.
 Nenhuma credencial deve ser incluída no repositório nem em conversas.
 
+## Skills usadas para manter este repositório
+
+Ficam em `.claude/skills/`, são de terceiros e mantêm a licença de origem, que acompanha cada pasta.
+
+| Skill | Origem | Licença |
+|---|---|---|
+| `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills), `skills/skill-creator/`, commit `719bc4d770751e89b8937629f83a2f87bcdef070` | Apache-2.0 |
+| `writing-for-agents` | [mattpocock/skills](https://github.com/mattpocock/skills), `skills/productivity/writing-for-agents/`, commit `558baad362af1352fb24c7998d758ba15ed8d581` | MIT |
+| `superpowers-writing-skills` | [obra/superpowers](https://github.com/obra/superpowers), `skills/writing-skills/`, commit `522986dabe61efd8bee711a6ffe30df679cf6195` | MIT |
+| `living-docs-governance` | [affaan-m/ECC](https://github.com/affaan-m/ECC), `skills/living-docs-governance/`, commit `d2ea884e813acaef74362f09a53f4a5d6626ecdd` | MIT |
+
 ## Licença e autoria
 
 [MIT](LICENSE). **Projeto independente e não oficial.** Estas skills não
